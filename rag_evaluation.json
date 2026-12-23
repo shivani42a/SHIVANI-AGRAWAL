@@ -1,0 +1,339 @@
+{
+  "section_chunks": 12,
+  "fixed_chunks": 15,
+  "embedding_dimensions": {
+    "section": 384,
+    "fixed": 384
+  },
+  "cosine_verification": {
+    "pairs": 20,
+    "largest_absolute_difference": 1.1102230246251565e-16
+  },
+  "summary": {
+    "section": {
+      "hit1_count": 5,
+      "hit1_pct": 41.666666666666664,
+      "hit3_count": 8,
+      "hit3_pct": 66.66666666666667
+    },
+    "fixed200": {
+      "hit1_count": 1,
+      "hit1_pct": 8.333333333333334,
+      "hit3_count": 1,
+      "hit3_pct": 8.333333333333334
+    },
+    "keyword": {
+      "hit1_count": 5,
+      "hit1_pct": 41.666666666666664,
+      "hit3_count": 8,
+      "hit3_pct": 66.66666666666667
+    }
+  },
+  "rows": [
+    {
+      "method": "section",
+      "question": "My food reached after an hour, do I get anything for the wait?",
+      "target": "P01",
+      "top1": "P10",
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "method": "section",
+      "question": "How long until the money is back in my bank account after cancelling?",
+      "target": "P02",
+      "top1": "P09",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "section",
+      "question": "They forgot to include my raita",
+      "target": "P03",
+      "top1": "P02",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "section",
+      "question": "The biryani was stone cold and soggy when it arrived",
+      "target": "P04",
+      "top1": "P01",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "section",
+      "question": "Amount debited from my UPI but the order did not go through",
+      "target": "P05",
+      "top1": "P05",
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "section",
+      "question": "Can I pay by cash for a 3000 rupee order?",
+      "target": "P06",
+      "top1": "P06",
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "section",
+      "question": "I changed my mind right after placing the order, any charge?",
+      "target": "P07",
+      "top1": "P07",
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "section",
+      "question": "Can I use two coupons together?",
+      "target": "P08",
+      "top1": "P05",
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "method": "section",
+      "question": "I got a new SIM and need to update my registered number",
+      "target": "P09",
+      "top1": "P02",
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "method": "section",
+      "question": "The app freezes whenever I open the cart",
+      "target": "P10",
+      "top1": "P10",
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "section",
+      "question": "Do Gold members pay delivery fee on small orders?",
+      "target": "P11",
+      "top1": "P11",
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "section",
+      "question": "Nobody solved my issue for three days, who do I talk to?",
+      "target": "P12",
+      "top1": "P06",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "fixed200",
+      "question": "My food reached after an hour, do I get anything for the wait?",
+      "target": "P01",
+      "top1": "F2400",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "fixed200",
+      "question": "How long until the money is back in my bank account after cancelling?",
+      "target": "P02",
+      "top1": "F1000",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "fixed200",
+      "question": "They forgot to include my raita",
+      "target": "P03",
+      "top1": "F400",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "fixed200",
+      "question": "The biryani was stone cold and soggy when it arrived",
+      "target": "P04",
+      "top1": "F000",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "fixed200",
+      "question": "Amount debited from my UPI but the order did not go through",
+      "target": "P05",
+      "top1": "F1000",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "fixed200",
+      "question": "Can I pay by cash for a 3000 rupee order?",
+      "target": "P06",
+      "top1": "F1400",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "fixed200",
+      "question": "I changed my mind right after placing the order, any charge?",
+      "target": "P07",
+      "top1": "F1600",
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "fixed200",
+      "question": "Can I use two coupons together?",
+      "target": "P08",
+      "top1": "F2200",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "fixed200",
+      "question": "I got a new SIM and need to update my registered number",
+      "target": "P09",
+      "top1": "F400",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "fixed200",
+      "question": "The app freezes whenever I open the cart",
+      "target": "P10",
+      "top1": "F2400",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "fixed200",
+      "question": "Do Gold members pay delivery fee on small orders?",
+      "target": "P11",
+      "top1": "F2600",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "fixed200",
+      "question": "Nobody solved my issue for three days, who do I talk to?",
+      "target": "P12",
+      "top1": "F400",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "keyword",
+      "question": "My food reached after an hour, do I get anything for the wait?",
+      "target": "P01",
+      "top1": "P04",
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "method": "keyword",
+      "question": "How long until the money is back in my bank account after cancelling?",
+      "target": "P02",
+      "top1": "P05",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "keyword",
+      "question": "They forgot to include my raita",
+      "target": "P03",
+      "top1": "P01",
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "method": "keyword",
+      "question": "The biryani was stone cold and soggy when it arrived",
+      "target": "P04",
+      "top1": "P04",
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "keyword",
+      "question": "Amount debited from my UPI but the order did not go through",
+      "target": "P05",
+      "top1": "P02",
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "method": "keyword",
+      "question": "Can I pay by cash for a 3000 rupee order?",
+      "target": "P06",
+      "top1": "P01",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "keyword",
+      "question": "I changed my mind right after placing the order, any charge?",
+      "target": "P07",
+      "top1": "P07",
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "keyword",
+      "question": "Can I use two coupons together?",
+      "target": "P08",
+      "top1": "P01",
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "method": "keyword",
+      "question": "I got a new SIM and need to update my registered number",
+      "target": "P09",
+      "top1": "P09",
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "keyword",
+      "question": "The app freezes whenever I open the cart",
+      "target": "P10",
+      "top1": "P10",
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "keyword",
+      "question": "Do Gold members pay delivery fee on small orders?",
+      "target": "P11",
+      "top1": "P11",
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "method": "keyword",
+      "question": "Nobody solved my issue for three days, who do I talk to?",
+      "target": "P12",
+      "top1": "P02",
+      "hit1": false,
+      "hit3": false
+    }
+  ],
+  "boundary_examples": [
+    {
+      "chunk_id": "F000",
+      "source": "FIXED",
+      "text": "# Care Policy Handbook\n\n## P01 - Late Delivery Compensation\nWhen an order arrives 30 minutes or more after the promised ETA, the customer receives a 50 INR wallet credit. When it arrives 60 minutes or"
+    },
+    {
+      "chunk_id": "F200",
+      "source": "FIXED",
+      "text": " more after the promised ETA, the credit is 100 INR. Credits are added automatically within 24 hours and do not need a request.\n\n## P02 - Refund Timelines\nApproved refunds go back to the original paym"
+    },
+    {
+      "chunk_id": "F400",
+      "source": "FIXED",
+      "text": "ent method. Wallet refunds are instant, UPI refunds take 2 to 3 business days, and card refunds take 5 to 7 business days. Refund timelines start when the refund is approved, not when the order was pl"
+    }
+  ]
+}

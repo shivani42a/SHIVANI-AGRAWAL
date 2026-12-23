@@ -1,0 +1,182 @@
+{
+  "results": {
+    "logistic": {
+      "cv_mean": 0.7610369091047535,
+      "cv_std": 0.025750183429167406,
+      "precision": 0.23715415019762845,
+      "recall": 0.7058823529411765,
+      "f1": 0.35502958579881655,
+      "roc_auc": 0.7931057178116002,
+      "confusion": [
+        [
+          522,
+          193
+        ],
+        [
+          25,
+          60
+        ]
+      ]
+    },
+    "random_forest": {
+      "cv_mean": 0.7472915888768858,
+      "cv_std": 0.013774305011102913,
+      "precision": 0.32673267326732675,
+      "recall": 0.38823529411764707,
+      "f1": 0.3548387096774194,
+      "roc_auc": 0.7559029206088029,
+      "confusion": [
+        [
+          647,
+          68
+        ],
+        [
+          52,
+          33
+        ]
+      ]
+    },
+    "xgboost": {
+      "cv_mean": 0.7677053372750338,
+      "cv_std": 0.035637472298480855,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.3333333333333333,
+      "roc_auc": 0.7828054298642534,
+      "confusion": [
+        [
+          715,
+          0
+        ],
+        [
+          68,
+          17
+        ]
+      ]
+    },
+    "tuning": {
+      "rf_params": {
+        "max_depth": 6,
+        "n_estimators": 40
+      },
+      "rf_cv": 0.7602898890308581,
+      "xgb_params": {
+        "n_estimators": 30,
+        "max_depth": 2,
+        "learning_rate": 0.05
+      },
+      "xgb_cv": 0.7677360246616353
+    }
+  },
+  "thresholds": [
+    {
+      "threshold": 0.2,
+      "tn": 667,
+      "fp": 48,
+      "fn": 50,
+      "tp": 35,
+      "precision": 0.42168674698795183,
+      "recall": 0.4117647058823529,
+      "f1": 0.4166666666666667,
+      "cost_inr": 6720
+    },
+    {
+      "threshold": 0.3,
+      "tn": 707,
+      "fp": 8,
+      "fn": 65,
+      "tp": 20,
+      "precision": 0.7142857142857143,
+      "recall": 0.23529411764705882,
+      "f1": 0.35398230088495575,
+      "cost_inr": 7920
+    },
+    {
+      "threshold": 0.4,
+      "tn": 715,
+      "fp": 0,
+      "fn": 66,
+      "tp": 19,
+      "precision": 1.0,
+      "recall": 0.2235294117647059,
+      "f1": 0.36538461538461536,
+      "cost_inr": 7920
+    },
+    {
+      "threshold": 0.5,
+      "tn": 715,
+      "fp": 0,
+      "fn": 70,
+      "tp": 15,
+      "precision": 1.0,
+      "recall": 0.17647058823529413,
+      "f1": 0.3,
+      "cost_inr": 8400
+    }
+  ],
+  "best": {
+    "threshold": 0.2,
+    "tn": 667,
+    "fp": 48,
+    "fn": 50,
+    "tp": 35,
+    "precision": 0.42168674698795183,
+    "recall": 0.4117647058823529,
+    "f1": 0.4166666666666667,
+    "cost_inr": 6720
+  },
+  "champion": "xgb",
+  "columns": [
+    "order_hour",
+    "items_count",
+    "order_value_inr",
+    "delivery_distance_km",
+    "promised_eta_min",
+    "actual_delivery_min",
+    "restaurant_rating",
+    "customer_age",
+    "customer_tenure_days",
+    "orders_last_90d",
+    "avg_order_value_inr",
+    "is_high_value_order",
+    "order_month",
+    "order_dayofweek",
+    "is_weekend",
+    "delay_min",
+    "delay_ratio",
+    "value_per_item",
+    "membership_level_code",
+    "city_tier_Metro",
+    "city_tier_Tier-2",
+    "cuisine_category_Biryani",
+    "cuisine_category_Chinese",
+    "cuisine_category_Desserts",
+    "cuisine_category_Fast Food",
+    "cuisine_category_North Indian",
+    "cuisine_category_South Indian",
+    "payment_mode_Card",
+    "payment_mode_Cash on Delivery",
+    "payment_mode_UPI",
+    "payment_mode_Wallet",
+    "weather_Clear",
+    "weather_Rain",
+    "segment",
+    "city_Bengaluru",
+    "city_Chennai",
+    "city_Coimbatore",
+    "city_Delhi",
+    "city_Hyderabad",
+    "city_Indore",
+    "city_Jaipur",
+    "city_Lucknow",
+    "city_Mumbai",
+    "city_Pune",
+    "membership_level_Basic",
+    "membership_level_Gold",
+    "membership_level_Silver",
+    "distance_band_Long",
+    "distance_band_Medium",
+    "distance_band_Short",
+    "distance_band_Very long"
+  ]
+}

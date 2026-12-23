@@ -1,0 +1,80 @@
+{
+  "l1_zero": 12,
+  "l2_zero": 0,
+  "l1_removed": [
+    "promised_eta_min",
+    "actual_delivery_min",
+    "membership_level_code",
+    "city_tier_Metro",
+    "city_tier_Tier-2",
+    "cuisine_category_North Indian",
+    "payment_mode_Cash on Delivery",
+    "payment_mode_Wallet",
+    "city_Bengaluru",
+    "membership_level_Basic",
+    "membership_level_Gold",
+    "distance_band_Medium"
+  ],
+  "rf_oob_score": 0.855,
+  "rf_top10": {
+    "delay_ratio": 0.18083940270920212,
+    "delay_min": 0.14457708897316685,
+    "actual_delivery_min": 0.10745258598773141,
+    "restaurant_rating": 0.0600059581033263,
+    "delivery_distance_km": 0.040816099684082924,
+    "value_per_item": 0.03964900564921209,
+    "customer_tenure_days": 0.038401453891679066,
+    "order_value_inr": 0.03828270518283013,
+    "promised_eta_min": 0.03664269420816983,
+    "avg_order_value_inr": 0.03563746852784617
+  },
+  "permutation_top10": {
+    "delay_ratio": 0.0452357054709996,
+    "restaurant_rating": 0.029235705470999608,
+    "delay_min": 0.023243109831345123,
+    "actual_delivery_min": 0.012238584944467302,
+    "customer_tenure_days": -0.00028301110654052055,
+    "avg_order_value_inr": -0.00047058823529411153,
+    "delivery_distance_km": -0.0011550802139037365,
+    "promised_eta_min": -0.0017243932538050677,
+    "order_value_inr": -0.0027478403948991924,
+    "value_per_item": -0.00436363636363637
+  },
+  "fairness": {
+    "Metro": {
+      "n": 634,
+      "positive": 67,
+      "risk_share": 0.09305993690851735,
+      "recall": 0.40298507462686567,
+      "precision": 0.4576271186440678,
+      "fpr": 0.0564373897707231,
+      "tn": 535,
+      "fp": 32,
+      "fn": 40,
+      "tp": 27
+    },
+    "Tier-2": {
+      "n": 166,
+      "positive": 18,
+      "risk_share": 0.14457831325301204,
+      "recall": 0.4444444444444444,
+      "precision": 0.3333333333333333,
+      "fpr": 0.10810810810810811,
+      "tn": 132,
+      "fp": 16,
+      "fn": 10,
+      "tp": 8
+    }
+  },
+  "champion_threshold": 0.2,
+  "champion_test_confusion": [
+    [
+      667,
+      48
+    ],
+    [
+      50,
+      35
+    ]
+  ]
+}

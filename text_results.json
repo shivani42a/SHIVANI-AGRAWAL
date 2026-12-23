@@ -1,0 +1,51 @@
+{
+  "app_or_account": {
+    "precision": 0.9310344827586207,
+    "recall": 0.9,
+    "f1-score": 0.9152542372881356,
+    "support": 30.0
+  },
+  "food_quality": {
+    "precision": 1.0,
+    "recall": 0.9666666666666667,
+    "f1-score": 0.9830508474576272,
+    "support": 30.0
+  },
+  "late_delivery": {
+    "precision": 0.9354838709677419,
+    "recall": 0.9666666666666667,
+    "f1-score": 0.9508196721311475,
+    "support": 30.0
+  },
+  "payment_failure": {
+    "precision": 0.9375,
+    "recall": 1.0,
+    "f1-score": 0.967741935483871,
+    "support": 30.0
+  },
+  "refund_status": {
+    "precision": 0.9642857142857143,
+    "recall": 0.9,
+    "f1-score": 0.9310344827586207,
+    "support": 30.0
+  },
+  "wrong_or_missing_item": {
+    "precision": 0.9354838709677419,
+    "recall": 0.9666666666666667,
+    "f1-score": 0.9508196721311475,
+    "support": 30.0
+  },
+  "accuracy": 0.95,
+  "macro avg": {
+    "precision": 0.9506313231633031,
+    "recall": 0.9500000000000001,
+    "f1-score": 0.9497868078750916,
+    "support": 180.0
+  },
+  "weighted avg": {
+    "precision": 0.9506313231633031,
+    "recall": 0.95,
+    "f1-score": 0.9497868078750915,
+    "support": 180.0
+  }
+}
